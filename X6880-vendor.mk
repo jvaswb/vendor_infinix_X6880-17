@@ -790,7 +790,6 @@ PRODUCT_COPY_FILES += \
     vendor/infinix/X6880/proprietary/vendor/etc/init/vendor.transsion.hardware.trancam.trancamserver@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.transsion.hardware.trancam.trancamserver@1.0-service.rc \
     vendor/infinix/X6880/proprietary/vendor/etc/init/vendor.trustonic.tee@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.trustonic.tee@1.1-service.rc \
     vendor/infinix/X6880/proprietary/vendor/etc/init/volte_clientapi_ua.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/volte_clientapi_ua.rc \
-    vendor/infinix/X6880/proprietary/vendor/etc/init/wlan_assistant.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wlan_assistant.rc \
     vendor/infinix/X6880/proprietary/vendor/etc/libese-tms.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libese-tms.conf \
     vendor/infinix/X6880/proprietary/vendor/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci.conf \
     vendor/infinix/X6880/proprietary/vendor/etc/libnfc-nxp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp.conf \
@@ -914,7 +913,6 @@ PRODUCT_PACKAGES += \
     libaedv \
     libbwc \
     libccci_util \
-    libcustom_nvram \
     libgz_gp_client \
     libgz_uree \
     libhevce_sb.ca7.android \
@@ -926,9 +924,6 @@ PRODUCT_PACKAGES += \
     libmtkcutils \
     libmtkproperty \
     libmtkrillog \
-    libnvram \
-    libnvram_sec \
-    libstorage_otp \
     libvcodec_oal \
     libvcodecdrv_header_stub \
     libverno \
@@ -1538,6 +1533,7 @@ PRODUCT_PACKAGES += \
     libcodec2_vpp_rs_plugin \
     libcomposer_ext \
     libconnfem \
+    libcustom_nvram \
     libcvsd_mtk \
     libdecrypt \
     libdre \
@@ -1545,7 +1541,7 @@ PRODUCT_PACKAGES += \
     libfgauge_gm30 \
     libfile_op \
     libforkexecwrap \
-    libformatter \
+    libformatter_mtk \
     libged \
     libgpu_aux \
     libgpud \
@@ -1571,6 +1567,7 @@ PRODUCT_PACKAGES += \
     libmipc \
     libmml \
     libmnetlink_v104 \
+    libmnl_mtk \
     libmsbc_mtk \
     libmtk-fusion-ril-prop-vsim \
     libmtk-ril \
@@ -1609,6 +1606,8 @@ PRODUCT_PACKAGES += \
     libnir_neon_driver_ndk.mtk.vndk \
     libnpagent \
     libnpagent_server \
+    libnvram \
+    libnvram_sec \
     liboissr \
     liboissr_v3 \
     libperfctl_vendor \
@@ -1624,6 +1623,7 @@ PRODUCT_PACKAGES += \
     libsl_fp_impl \
     libspeech_enh_lib \
     libspeechparser_vendor \
+    libstorage_otp \
     libsysenv \
     libtflite_mtk_vendor \
     libtlcWidevineModularDrm \
@@ -1839,7 +1839,6 @@ PRODUCT_PACKAGES += \
     libitdfacebeauty \
     liblpcnr \
     libmagicsky_64 \
-    libmnl \
     libmorpho_HDSR \
     libmorpho_video_stabilizer \
     libmpbase \
@@ -1985,9 +1984,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mms@1.4 \
     vendor.mediatek.hardware.mms@1.5 \
     vendor.mediatek.hardware.mms@1.6 \
-    vendor.mediatek.hardware.mtkradioex@2.0 \
-    vendor.mediatek.hardware.mtkradioex@3.0 \
-    vendor.mediatek.hardware.netdagent@1.0 \
     vendor.mediatek.hardware.neuropilot.agent@1.0 \
     vendor.mediatek.hardware.neuropilot.agent@1.1 \
     vendor.mediatek.hardware.neuropilot.agent@1.2 \
@@ -2131,7 +2127,6 @@ PRODUCT_PACKAGES += \
     volte_rcs_ua \
     volte_stack \
     volte_ua \
-    wlan_assistant \
     wmt_launcher \
     wmt_loader
 
@@ -2349,7 +2344,6 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libitdfacebeauty_so \
     vendor_lib64_liblpcnr_so \
     vendor_lib64_libmagicsky_64_so \
-    vendor_lib64_libmnl_so \
     vendor_lib64_libmorpho_HDSR_so \
     vendor_lib64_libmorpho_video_stabilizer_so \
     vendor_lib64_libmpbase_so \
