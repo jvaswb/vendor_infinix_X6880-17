@@ -913,6 +913,8 @@ PRODUCT_PACKAGES += \
     libaedv \
     libbwc \
     libccci_util \
+    libcustom_nvram \
+    libfile_op \
     libgz_gp_client \
     libgz_uree \
     libhevce_sb.ca7.android \
@@ -924,6 +926,10 @@ PRODUCT_PACKAGES += \
     libmtkcutils \
     libmtkproperty \
     libmtkrillog \
+    libnvram \
+    libnvram_sec \
+    libpowerhalwrap_vendor \
+    libstorage_otp \
     libvcodec_oal \
     libvcodecdrv_header_stub \
     libverno \
@@ -1533,13 +1539,11 @@ PRODUCT_PACKAGES += \
     libcodec2_vpp_rs_plugin \
     libcomposer_ext \
     libconnfem \
-    libcustom_nvram \
     libcvsd_mtk \
     libdecrypt \
     libdre \
     libdynamiclog \
     libfgauge_gm30 \
-    libfile_op \
     libforkexecwrap \
     libformatter_mtk \
     libged \
@@ -1582,6 +1586,7 @@ PRODUCT_PACKAGES += \
     libmtkmipc-ril \
     libmtknetcap \
     libmtknetutils \
+    libmtkperf_client_vendor \
     libmtkrilutils \
     libmtkshifter_vendor \
     libmtksysutils \
@@ -1606,8 +1611,6 @@ PRODUCT_PACKAGES += \
     libnir_neon_driver_ndk.mtk.vndk \
     libnpagent \
     libnpagent_server \
-    libnvram \
-    libnvram_sec \
     liboissr \
     liboissr_v3 \
     libperfctl_vendor \
@@ -1623,7 +1626,6 @@ PRODUCT_PACKAGES += \
     libsl_fp_impl \
     libspeech_enh_lib \
     libspeechparser_vendor \
-    libstorage_otp \
     libsysenv \
     libtflite_mtk_vendor \
     libtlcWidevineModularDrm \
